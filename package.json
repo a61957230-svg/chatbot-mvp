@@ -1,0 +1,23 @@
+{
+  "name": "chatbot-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ai-sdk/react": "^3.0.107",
+    "ai": "^6.0.105",
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-markdown": "^10.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.2.3"
+  }
+}
